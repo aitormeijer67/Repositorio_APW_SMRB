@@ -1,0 +1,46 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #EEF2F5;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: #369;
+}
+
+.tarjeta {
+  width: 300px;
+  padding: 20px;
+  border: 2px solid #369;
+  border-radius: 8px;
+  background-color: #fff;
+  text-align: center;
+  margin: 20px auto;
+}
+
+img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid #369;
+}
+h2 {
+   margin: 10px 0px 5px 0px;
+   font-size: 20px;
+}
+
+.cargo {
+  color: #369;
+  font-weight: bold;
+  margin-top: 0px;
+}
+
+.premium {
+  border: 4px double #daa520;
+  background-color: #fffbea;
+}
