@@ -1,0 +1,85 @@
+/*
+   Ejercicio 5 · Horario de clase y formulario de contacto
+
+*/
+* {
+   box-sizing: border-box; 
+}
+
+body {
+   font-family: 'Arial', sans-serif;
+   color: #222;
+}
+
+.menu {
+   list-style: none; 
+   background-color: #036;
+   padding: 0px 0px 0px 0px;
+}
+
+.menu li {
+   display: inline-block;
+}
+
+.menu a{
+   display: inline-block;
+   padding: 10px 15px;
+   color: #FFF;
+   text-decoration: none;
+}
+
+.menu a:hover{
+   background-color: #069;
+}
+
+table {
+   border-collapse: collapse;
+   width: 100%;
+}
+
+th, td {
+   border: 1px solid #99A;
+   padding: 8px;
+   text-align: center;
+}
+
+th {
+   background-color: #036;
+   color: #FFF;
+}
+
+caption {
+   font-weight: 900;
+   text-align: left;
+   padding-bottom: 8px;
+}
+
+tr:nth-child(even) {
+   background-color: #eef;
+}
+
+tr:nth-child(odd) {
+   background-color: #fff;
+}
+
+tr:hover {
+   background-color: #ffd;
+}
+
+form {
+   width: 400px;
+   display: block;
+   font-weight: 900;
+   margin-top: 12px;
+}
+
+input, textarea {
+   width: 100%;
+   padding: 8px;
+   border: 1px solid #999;
+}
+
+.oculto {
+   display: none;
+   visibility: hidden;
+}

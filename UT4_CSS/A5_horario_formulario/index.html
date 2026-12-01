@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>1.º DAW · Horario y contacto</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <ul class="menu">
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#horario">Horario</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#">Moodle</a></li>
+    </ul>
+
+    <h1>1.º DAW · Grupo A</h1>
+
+    <h2 id="horario">Horario semanal</h2>
+    <table>
+        <caption>Horario de mañana (curso 2026-2027)</caption>
+        <thead>
+            <tr><th>Hora</th><th>Lunes</th><th>Martes</th><th>Miércoles</th><th>Jueves</th><th>Viernes</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>8:00</td><td>Programación</td><td>Lenguajes de marcas</td><td>Bases de datos</td><td>Programación</td><td>Sistemas</td></tr>
+            <tr><td>9:00</td><td>Programación</td><td>Lenguajes de marcas</td><td>Bases de datos</td><td>Entornos</td><td>Sistemas</td></tr>
+            <tr><td>10:00</td><td>Sistemas</td><td>Bases de datos</td><td>Programación</td><td>Lenguajes de marcas</td><td>Entornos</td></tr>
+            <tr><td>11:30</td><td>Itinerario personal</td><td>Programación</td><td>Lenguajes de marcas</td><td>Bases de datos</td><td>Programación</td></tr>
+        </tbody>
+    </table>
+
+    <h2 id="contacto">Contacto</h2>
+    <form>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre">
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email">
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <p class="oculto">Depuración: formulario sin conectar al servidor.</p>
+</body>
+</html>
