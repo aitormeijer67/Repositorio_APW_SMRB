@@ -1,0 +1,86 @@
+/*
+   Ejercicio 6 · Tienda con avisos
+
+*/
+* {
+    box-sizing: border-box;
+}
+
+body {
+   margin: 0;
+   background-color: #f4f4f4;
+   font-family: Arial, sans-serif;
+}
+
+cabecera {
+   position: sticky; top: 0;
+   background-color: #222;
+   color: #fff;
+   padding: 10px 20px;
+   z-index: 10;
+}
+
+h1 {
+   margin: 0;
+}
+
+main {
+   padding: 20px;
+   padding-bottom: 120px;
+}
+
+.producto {
+   position: relative;
+   display: inline-block;
+   width: 30%;
+   margin: 1%;
+   vertical-align: top;
+   background-color: #fff;
+   border: 1px solid #ddd;
+   padding: 15px;
+   text-align: center;
+}
+
+.producto img {
+   width: 100%;
+}
+
+.precio {
+   color: #c00;
+   font-size: 20px;
+   font-weight: bold;
+}
+
+.insignia {
+   position: absolute;
+   top: 10px;
+   right: 10px;
+   background-color: #c00;
+   color: #fff;
+   padding: 4px 8px;
+   font-size: 12px;
+   font-weight: bold;
+   border-radius: 20px;
+}
+
+.arriba {
+   position: fixed;
+   right: 20px;
+   bottom: 90px;
+   background-color: #069;
+   color: #fff;
+   text-decoration: none;
+   padding: 10px 16px;
+   border-radius: 20px;
+}
+
+.aviso {
+   position: fixed;
+   right: 0px;
+   bottom: 0px;
+   width: 100%;
+   background-color: rgba(0, 0, 0, 0.85);
+   color: #fff;
+   padding: 15px 20px;
+   z-index: 100;
+}
